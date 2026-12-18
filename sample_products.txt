@@ -1,0 +1,3 @@
+Mouse,499,12
+Keyboard,999,8
+Monitor,7500,5
